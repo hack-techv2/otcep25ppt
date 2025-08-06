@@ -19,7 +19,7 @@ Contains all the practical exercises and hands-on materials conducted during the
 **Windows Defender Warning**: The `OTCEP25.zip` file contains PowerCat payload that may be flagged as malicious by Windows Defender and other antivirus solutions.
 
 ### Required Action:
-Before extracting or using the contents of `OTCEP25.zip`, you **must whitelist the entire folder** where this repository is cloned to prevent Windows Defender from automatically deleting the files.
+**Before extracting or using the contents of `OTCEP25.zip`, you must whitelist the entire folder where this repository is cloned to prevent Windows Defender from automatically deleting the files.**
 
 **To whitelist the folder:**
 1. Open Windows Security (Windows Defender)
